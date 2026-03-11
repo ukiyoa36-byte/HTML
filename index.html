@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Habibi</title>
+    <style>
+        .toggle-btn {
+            margin-top: 1rem;
+            cursor: pointer;
+            background-color: midnightblue;
+            color: white;
+            border: none;
+            padding: 0.5rem 1rem;
+            border-radius: 1rem;
+        }
+        .toggle-btn:hover {
+            background-color: blue;
+        }
+        .active {
+            background-color: salmon;
+        }
+    </style>
+</head>
+<body>
+    <h1>Hello World</h1>
+    <h2>Welcome to Habibi</h2>
+    <label for="">Nama : </label> <br>
+    <input type="text" name=""><br>
+    <label for="">pasword : </label><br>
+    <input type="password" name=""><br> 
+    <button class="toggle-btn">Toggle</button>
+
+
+
+    <script>
+        const btn = document.querySelector('.toggle-btn');
+        btn.addEventListener('click', function(e) {
+            document.body.classList.toggle('active');
+            alert('brian lolokkkkk');
+        } )
+
+    </script>
+    
+</body>
+</html>
